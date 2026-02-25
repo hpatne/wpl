@@ -1,0 +1,13 @@
+.layout {
+    display: flex;
+}
+
+.sidebar {
+    width: 25%;
+    padding: 20px;
+}
+
+.content {
+    width: 75%;
+    padding: 20px;
+}

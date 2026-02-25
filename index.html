@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store</title>
+
+    <!-- Task 2: Internal CSS for Navigation -->
+    <style>
+        nav {
+            text-align: center;
+            margin: 15px 0;
+        }
+        nav a {
+            text-decoration: none;
+            color: #2c3e50;
+            padding: 10px 15px;
+            display: inline-block;
+            font-size: 18px;
+        }
+        nav a:hover {
+            background-color: #ffffff88;
+            color: #8B0000;
+        }
+    </style>
+
+    <!-- Task 10: Offer Box Styling -->
+    <style>
+        .offer-box {
+            background-color: #ffefd5;
+            color: #8B0000;
+            font-size: 22px;
+            font-weight: bold;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ff9800;
+            text-shadow: 1px 1px 2px #aaa;
+            animation: glow 1.5s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                box-shadow: 0 0 10px #ff9800;
+            }
+            to {
+                box-shadow: 0 0 25px #ff4500;
+            }
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="table.css">
+    <link rel="stylesheet" href="layout.css">
+</head>
+
+<body bgcolor="#ff9800">
+
+<header style="background-color:#f4f4f4; padding:20px; border:2px solid #333;">
+    <h1 style="color:#8B0000; margin:0; text-align:center;">
+        Online Book Store
+    </h1>
+
+    <!-- Task 1: Welcome Message -->
+    <p id="welcome" style="text-align:center; color:#555;"></p>
+
+    <!-- Task 2: Book Details Output -->
+    <div id="bookDetails" style="text-align:center; margin-top:10px; font-size:18px;"></div>
+
+    <script>
+        // Task 1: Welcome Message using DOM
+        document.getElementById("welcome").innerText =
+            "Welcome to Online Book Shop";
+
+        // Task 2: Book Price Data Types
+        let title = "Atomic Habits";   // string
+        let price = 499;              // number
+        let inStock = true;            // boolean
+
+        document.getElementById("bookDetails").innerHTML =
+            "Book Title: " + title + "<br>" +
+            "Price: ₹" + price + "<br>" +
+            "In Stock: " + inStock;
+
+            
+    </script>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="register.html">Register</a>
+</nav>
+
+<div style="text-align:center; margin:20px 0;">
+    <img src="banner.jpg" alt="Online Book Store Banner" width="80%" height="250">
+</div>
+
+<div class="layout">
+<section class="content">
+    <table>
+        <caption><b>Book Price Comparison</b></caption>
+        <tr>
+            <th>Book</th>
+            <th>Author</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>The Alchemist</td>
+            <td>Paulo Coelho</td>
+            <td>₹399</td>
+        </tr>
+        <tr>
+            <td>Atomic Habits</td>
+            <td>James Clear</td>
+            <td>₹499</td>
+        </tr>
+        <tr>
+            <td>Rich Dad Poor Dad</td>
+            <td>Robert Kiyosaki</td>
+            <td>₹450</td>
+        </tr>
+    </table>
+</section>
+</div>
+
+<div class="offer-box">
+    🔥 Special Offer: Flat 20% OFF on Best Sellers! 🔥
+</div>
+
+<link rel="stylesheet" href="nav.css">
+
+<footer>
+    © 2026 Online Book Store
+</footer>
+
+</body>
+</html>

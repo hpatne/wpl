@@ -1,0 +1,26 @@
+/* Page background */
+body {
+    background-color: #f2f6fa;
+}
+
+/* Task 6: Featured Books Gallery - Left aligned, vertical */
+
+.gallery {
+    display: flex;
+    flex-direction: column;   /* one below the other */
+    align-items: flex-start;  /* LEFT alignment */
+    margin-left: 20px;
+}
+
+.gallery img {
+    width: 150px;
+    height: 220px;
+    margin: 15px 0;           /* vertical spacing */
+    border: 2px solid #ccc;
+    transition: transform 0.3s ease;
+}
+
+/* Hover zoom effect */
+.gallery img:hover {
+    transform: scale(1.1);
+}

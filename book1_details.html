@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Alchemist - Details</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 60%;
+            margin: 30px auto;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        h2, p {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<h2>The Alchemist</h2>
+
+<p>
+    <b>Author:</b> Paulo Coelho <br>
+    <b>Description:</b> A philosophical novel about destiny and dreams.
+</p>
+
+<!-- Book Price Table -->
+<table>
+    <tr>
+        <th>Price (₹)</th>
+        <th>Quantity</th>
+        <th>Total Amount (₹)</th>
+    </tr>
+    <tr>
+        <td id="price"></td>
+        <td id="quantity"></td>
+        <td id="remaining"></td>
+    </tr>
+</table>
+
+<script>
+
+    let price = 399;
+    let quantity = 2;
+
+
+    let remaining = price * quantity;
+
+    document.getElementById("price").innerText = price;
+    document.getElementById("quantity").innerText = quantity;
+    document.getElementById("remaining").innerText = remaining;
+</script>
+
+</body>
+</html>
